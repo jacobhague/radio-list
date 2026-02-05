@@ -4,6 +4,9 @@ Download my `live_streams.sii` or you can use my code, which is just a pandas da
 
 
 ## Setup
+
+If you want to use the same packages as me.
+
 1. Create a virtual environment:
 
     ```bash
